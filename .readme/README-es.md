@@ -307,6 +307,12 @@ Las capacidades completadas y los planes futuros se mantienen como una lista mar
 
 ******
 
+#### v3.5.2
+
+###### 2026/12/01
+
+* `Corrección` Cuando la apariencia del plugin no coincidía con la del sistema (por ejemplo, un sistema claro con el plugin siguiendo un AutoJs6 oscuro), un arranque en frío mostraba primero el modo y el idioma del sistema y luego saltaba a los del plugin. Ahora el plugin recuerda el último idioma, modo y color de tema de AutoJs6, así que la primera pantalla de un arranque en frío ya los usa; en Android 12 y posteriores además comunica su apariencia al sistema, así que desde el segundo inicio después de instalarlo la pantalla de inicio también la usa desde el principio (en Android 11 y anteriores la pantalla de inicio sigue al sistema)
+
 #### v3.5.1
 
 ###### 2026/11/20
@@ -323,12 +329,6 @@ Las capacidades completadas y los planes futuros se mantienen como una lista mar
 * `Función` Compresión PNG con pérdida: cuando el formato es PNG, el convertidor, la conversión por lotes y el diálogo de guardado del editor ofrecen un interruptor "Compresión con pérdida" (desactivado por defecto); al activarlo se puede usar el control de calidad y se admiten ligeras diferencias de color a cambio de un archivo más pequeño. La diferencia está acotada (como máximo 1 nivel por canal de color con calidad 90 o superior), la transparencia no cambia y la imagen no se reduce a 256 colores
 * `Función` Un PNG comprimido con pérdida puede usar "Tamaño de archivo objetivo", que elige la calidad más alta que no supera el objetivo
 * `Mejora` gallery.convert en los scripts acepta targetBytes para la salida PNG (AutoJs6 6.8.1 o posterior cuando las opciones indican format "png"); con quality indicado y PNG como formato de guardado, gallery.edit abre el diálogo de guardado con "Compresión con pérdida" activado
-
-#### v3.4.4
-
-###### 2026/11/16
-
-* `Corrección` Los ajustes de apariencia indicaban que AutoJs6 no estaba disponible aunque estuviera instalado y habilitado, lo que impedía seguir su idioma, modo nocturno y color del tema
 
 ##### Historial completo
 

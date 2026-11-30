@@ -307,6 +307,12 @@ Completed capabilities and upcoming plans are maintained as a checkable list in 
 
 ******
 
+#### v3.5.2
+
+###### 2026/12/01
+
+* `Fixed` When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), a cold start first showed the system's night mode and language and then jumped to the plugin's. The plugin now remembers the last AutoJs6 language, night mode and theme color, so the first screen of a cold start already uses them; on Android 12 and later it also tells the system its appearance, so from the second start after installation the splash screen uses it right away too (on Android 11 and earlier the splash screen still follows the system)
+
 #### v3.5.1
 
 ###### 2026/11/20
@@ -323,12 +329,6 @@ Completed capabilities and upcoming plans are maintained as a checkable list in 
 * `Added` Lossy PNG compression: with PNG as the format, the converter, batch conversion and the editor's save dialog offer a "Lossy compression" switch (off by default); turning it on enables the quality slider and allows slight color differences for a smaller file. The difference is bounded (at most 1 level per color channel at quality 90 and above), transparency is unchanged, and the image is not reduced to 256 colors
 * `Added` Lossily compressed PNG can use "Target file size", which picks the highest quality that stays within the target
 * `Improved` gallery.convert in scripts accepts targetBytes for PNG output (AutoJs6 6.8.1 or later when the options name format "png"); with quality given and PNG as the save format, gallery.edit opens the save dialog with "Lossy compression" on
-
-#### v3.4.4
-
-###### 2026/11/16
-
-* `Fixed` Appearance settings reported AutoJs6 as unavailable even when installed and enabled, preventing its language, night mode and theme color from being followed
 
 ##### Full history
 

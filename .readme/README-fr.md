@@ -307,6 +307,12 @@ Les capacités achevées et les projets à venir sont tenus sous forme de liste 
 
 ******
 
+#### v3.5.2
+
+###### 2026/12/01
+
+* `Correctif` Lorsque l'apparence du plugin diffère de celle du système (par exemple un système clair et le plugin qui suit un AutoJs6 sombre), un démarrage à froid affichait d'abord le mode et la langue du système, puis basculait vers ceux du plugin. Le plugin retient désormais la dernière langue, le dernier mode et la dernière couleur de thème d'AutoJs6, si bien que le premier écran d'un démarrage à froid les utilise déjà; sur Android 12 et versions ultérieures, il indique aussi son apparence au système, si bien qu'à partir du deuxième lancement après l'installation l'écran de démarrage l'utilise d'emblée (sur Android 11 et versions antérieures, l'écran de démarrage suit toujours le système)
+
 #### v3.5.1
 
 ###### 2026/11/20
@@ -323,12 +329,6 @@ Les capacités achevées et les projets à venir sont tenus sous forme de liste 
 * `Fonctionnalité` Compression PNG avec perte: lorsque le format est PNG, le convertisseur, la conversion par lot et le dialogue d'enregistrement de l'éditeur proposent un interrupteur "Compression avec perte" (désactivé par défaut); une fois activé, le curseur de qualité devient utilisable et de légers écarts de couleur sont admis pour un fichier plus petit. L'écart est borné (au plus 1 niveau par canal de couleur à partir de la qualité 90), la transparence est inchangée et l'image n'est pas réduite à 256 couleurs
 * `Fonctionnalité` Un PNG compressé avec perte peut utiliser "Taille de fichier cible", qui choisit la qualité la plus élevée ne dépassant pas la cible
 * `Amélioration` gallery.convert dans les scripts accepte targetBytes pour une sortie PNG (AutoJs6 6.8.1 ou plus récent lorsque les options indiquent format "png"); avec quality indiqué et un enregistrement en PNG, gallery.edit ouvre le dialogue d'enregistrement avec "Compression avec perte" activé
-
-#### v3.4.4
-
-###### 2026/11/16
-
-* `Correctif` Les paramètres d'apparence indiquaient qu'AutoJs6 était indisponible même après son installation et son activation, empêchant de suivre sa langue, son mode nuit et sa couleur de thème
 
 ##### Historique complet
 
