@@ -6,9 +6,11 @@
 
 ## v3.5.2
 
-###### 2026/12/01
+###### 2026/12/03
 
 * `Corrección` Cuando la apariencia del plugin no coincidía con la del sistema (por ejemplo, un sistema claro con el plugin siguiendo un AutoJs6 oscuro), un arranque en frío mostraba primero el modo y el idioma del sistema y luego saltaba a los del plugin. Ahora el plugin recuerda el último idioma, modo y color de tema de AutoJs6, así que la primera pantalla de un arranque en frío ya los usa; en Android 12 y posteriores además comunica su apariencia al sistema, así que desde el segundo inicio después de instalarlo la pantalla de inicio también la usa desde el principio (en Android 11 y anteriores la pantalla de inicio sigue al sistema)
+* `Corrección` Los botones Deshacer de la barra que aparece tras eliminar imágenes y del editor usaban un término de revocación (de cancelación de descarga en árabe) en las interfaces en francés, español, ruso y árabe
+* `Mejora` Se reemplazaron los enlaces a autojs6.com por sus direcciones en GitHub (el dominio caduca en marzo de 2027)
 
 ## v3.5.1
 
