@@ -134,7 +134,7 @@
   "p_plugin_interface": "宿主通过以下标识发现并调用插件",
   "p_plugin_scope": "当前实现基于 explorer-action 协议版本 {{ protocol_version }}: 主要动作 `view-image` 声明单文件目标, 只读访问, `readSiblings` 与 `targetTrash`. 宿主会话只暴露同目录直属文件; 插件仅保留受支持, 可读且非符号链接的图像, 按自然文件名排序, 并在选中图像周围维持最多 128 页的有界窗口. 选择工具栏动作 `view-images` 声明多文件与 `targetTrash`, 不启用 `readSiblings`; 它接受同一父目录下 1 至 128 张受支持图像, 保留宿主选择顺序, 且只传递宿主明确授权的目标. `targetTrash` 只允许查看器把请求目标逐张移入宿主回收站, 每次都是可撤销的批次, 同级图像不在其内. `edit-image` 与 `convert-image` 声明 `ACCESS_MANAGE_TARGET`: 新文件经会话暂存, 读回校验后发布; 覆盖使用宿主的目标替换, 可调用一次 `undoTargetReplacement` 撤销. 文件信息, 移动与重命名仍由宿主提供; 未安装本插件时, 宿主降级为只读的外部 `ACTION_VIEW` 请求. 第三个选择工具栏动作 `convert-images` 声明多个文件与 `ACCESS_CREATE_IN_PARENT`: 每张图片在原目录创建一个新文件, 读回校验后以输出批次一起发布, 任何一张失败则全部回滚.",
   "h3_roadmap": "开发路线图",
-  "p_roadmap_status": "已完成能力与后续计划以可勾选清单维护在 ROADMAP.md 中. 未勾选条目表示规划意向, 不代表当前版本能力.",
+  "p_roadmap_status": "已完成的能力以可勾选清单记录在 ROADMAP.md 中.",
   "text_open_roadmap": "查看可勾选的 ROADMAP.md",
   "h3_release_history": "版本记录",
   "h5_for_more_release_history": "完整记录",

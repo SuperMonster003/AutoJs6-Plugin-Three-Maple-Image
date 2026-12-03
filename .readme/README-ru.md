@@ -297,7 +297,7 @@ required host build: 5352
 
 ******
 
-Завершенные возможности и предстоящие планы ведутся в виде списка с отметками в ROADMAP.md. Неотмеченные пункты выражают намерение и не описывают текущие возможности.
+Завершенные возможности записаны в виде списка с отметками в ROADMAP.md.
 
 - [Открыть ROADMAP.md со списком отметок](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Maple-Image/blob/master/ROADMAP.md)
 

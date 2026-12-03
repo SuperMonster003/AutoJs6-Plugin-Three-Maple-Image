@@ -134,7 +134,7 @@
   "p_plugin_interface": "宿主透過以下標識發現並呼叫外掛",
   "p_plugin_scope": "目前實作基於 explorer-action 協定版本 {{ protocol_version }}: 主要動作 `view-image` 聲明單一檔案目標, 唯讀存取, `readSiblings` 與 `targetTrash`. 主程式工作階段只公開同一目錄的直屬檔案; 外掛僅保留受支援, 可讀且非符號連結的圖片, 按自然檔案名稱排序, 並在選取圖片周圍維持最多 128 頁的有界視窗. 選取工具列動作 `view-images` 聲明多個檔案與 `targetTrash`, 不啟用 `readSiblings`; 它接受同一上層目錄下 1 至 128 張受支援圖片, 保留主程式選取順序, 並只傳遞主程式明確授權的目標. `targetTrash` 只允許檢視器把請求目標逐張移入主程式回收站, 每次都是可復原的批次, 同層圖片不在其內. `edit-image` 與 `convert-image` 聲明 `ACCESS_MANAGE_TARGET`: 新檔案經工作階段暫存, 讀回驗證後發布; 覆蓋使用主程式的目標取代, 可呼叫一次 `undoTargetReplacement` 復原. 檔案資訊, 移動與重新命名仍由主程式提供; 未安裝本外掛時, 主程式降級為唯讀的外部 `ACTION_VIEW` 請求. 第三個選取工具列動作 `convert-images` 聲明多個檔案與 `ACCESS_CREATE_IN_PARENT`: 每張圖片在原目錄建立一個新檔案, 讀回驗證後以輸出批次一起發布, 任何一張失敗則全部回復.",
   "h3_roadmap": "開發路線圖",
-  "p_roadmap_status": "已完成能力與後續計畫以可勾選清單維護在 ROADMAP.md 中. 未勾選條目表示規劃意向, 不代表目前版本能力.",
+  "p_roadmap_status": "已完成的能力以可勾選清單記錄在 ROADMAP.md 中.",
   "text_open_roadmap": "檢視可勾選的 ROADMAP.md",
   "h3_release_history": "版本記錄",
   "h5_for_more_release_history": "完整記錄",

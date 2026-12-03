@@ -297,7 +297,7 @@ L'implémentation actuelle vise la version 24 du protocole explorer-action: l'ac
 
 ******
 
-Les capacités achevées et les projets à venir sont tenus sous forme de liste cochable dans ROADMAP.md. Les cases non cochées expriment une intention et ne décrivent pas les capacités actuelles.
+Les capacités achevées sont consignées sous forme de liste cochable dans ROADMAP.md.
 
 - [Ouvrir le ROADMAP.md cochable](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Maple-Image/blob/master/ROADMAP.md)
 

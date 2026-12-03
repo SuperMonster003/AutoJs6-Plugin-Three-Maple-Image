@@ -297,7 +297,7 @@ required host build: 5352
 
 ******
 
-完成済みの機能と今後の計画はチェック可能なリストとして ROADMAP.md で管理しています. 未チェックの項目は意向を示すもので, 現在の機能を表しません.
+完成済みの機能はチェック可能なリストとして ROADMAP.md に記録しています.
 
 - [チェック可能な ROADMAP.md を開く](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Maple-Image/blob/master/ROADMAP.md)
 

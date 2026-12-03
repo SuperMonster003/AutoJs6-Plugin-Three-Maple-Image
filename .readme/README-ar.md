@@ -297,7 +297,7 @@ required host build: 5352
 
 ******
 
-تدار القدرات المكتملة والخطط القادمة كقائمة قابلة للتأشير في ROADMAP.md. تعبر البنود غير المؤشرة عن نية ولا تصف القدرات الحالية.
+القدرات المكتملة مدونة كقائمة قابلة للتأشير في ROADMAP.md.
 
 - [فتح ROADMAP.md القابل للتأشير](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Maple-Image/blob/master/ROADMAP.md)
 

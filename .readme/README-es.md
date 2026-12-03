@@ -297,7 +297,7 @@ La implementación actual se basa en la versión 24 del protocolo explorer-actio
 
 ******
 
-Las capacidades completadas y los planes futuros se mantienen como una lista marcable en ROADMAP.md. Los elementos sin marcar expresan una intención y no describen las capacidades actuales.
+Las capacidades completadas se registran como una lista marcable en ROADMAP.md.
 
 - [Abrir el ROADMAP.md marcable](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Maple-Image/blob/master/ROADMAP.md)
 
