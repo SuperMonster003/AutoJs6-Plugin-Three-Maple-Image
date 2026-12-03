@@ -95,9 +95,9 @@ class ReleaseHistoryParserTest {
     // Q160 A: markdown links in a release note show as link text.
 
     @Test fun aPlainLinkBecomesItsText() {
-        val inline = ReleaseHistoryInlineParser.parse("See the [AutoJs6 documentation](https://docs.autojs6.com/#/imageConverter) for details")
+        val inline = ReleaseHistoryInlineParser.parse("See the [AutoJs6 documentation](https://supermonster003.github.io/AutoJs6-Documentation/#/imageConverter) for details")
         assertEquals("See the AutoJs6 documentation for details", inline.text)
-        assertEquals(listOf(ReleaseHistoryLink(8, 29, "https://docs.autojs6.com/#/imageConverter")), inline.links)
+        assertEquals(listOf(ReleaseHistoryLink(8, 29, "https://supermonster003.github.io/AutoJs6-Documentation/#/imageConverter")), inline.links)
         assertEquals("AutoJs6 documentation", inline.text.substring(inline.links[0].start, inline.links[0].end))
     }
 

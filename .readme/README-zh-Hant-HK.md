@@ -376,7 +376,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 文件: https://docs.autojs6.com
+- AutoJs6 文件: https://supermonster003.github.io/AutoJs6-Documentation
 - Android 安全檔案共享: https://developer.android.com/training/secure-file-sharing
 - Glide (圖像載入與渲染引擎): https://github.com/bumptech/glide
 

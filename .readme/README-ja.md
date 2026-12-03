@@ -376,7 +376,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 ドキュメント: https://docs.autojs6.com
+- AutoJs6 ドキュメント: https://supermonster003.github.io/AutoJs6-Documentation
 - Android の安全なファイル共有: https://developer.android.com/training/secure-file-sharing
 - Glide (画像読み込みとレンダリングエンジン): https://github.com/bumptech/glide
 

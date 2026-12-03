@@ -376,7 +376,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- Documentation AutoJs6: https://docs.autojs6.com
+- Documentation AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - Partage de fichiers sécurisé sur Android: https://developer.android.com/training/secure-file-sharing
 - Glide (moteur de chargement et de rendu d'images): https://github.com/bumptech/glide
 

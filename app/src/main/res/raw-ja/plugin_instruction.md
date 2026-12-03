@@ -29,7 +29,7 @@ if (images) {
 - どのメソッドにも Promise を返す非同期版があります (例: `gallery.pickAsync`). 同期版の `pick`, `edit`, `convert` は長時間待機することがあるため, UI スレッドでは呼び出せません.
 - 画像はファイルパスで指定し, 相対パスはスクリプトの作業ディレクトリを基準に解決されます. 出力は既定で元の画像の隣に書き出され (ファイル名に `_converted` または `_edited` が付きます), `output` オプションで場所を指定することもできます.
 - 画像の選択にはプラグインの写真へのアクセスが必要で, 選択画面が先に許可を求めます. 選択, 表示, 編集はプラグインの画面を開くため, AutoJs6 の画面が表示されている間にスクリプトを実行すると確実です.
-- 実行前に `gallery.isAvailable()` でプラグインが使えることを確認できます. すべてのオプションとエラーコードは [AutoJs6 ドキュメント > gallery](https://docs.autojs6.com/#/gallery) を参照してください.
+- 実行前に `gallery.isAvailable()` でプラグインが使えることを確認できます. すべてのオプションとエラーコードは [AutoJs6 ドキュメント > gallery](https://supermonster003.github.io/AutoJs6-Documentation/#/gallery) を参照してください.
 
 ### 動作要件
 

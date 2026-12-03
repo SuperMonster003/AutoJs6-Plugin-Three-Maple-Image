@@ -29,7 +29,7 @@ if (images) {
 - 모든 메서드에는 Promise를 반환하는 비동기 형태가 있습니다 (예: `gallery.pickAsync`). 동기 방식의 `pick`, `edit`, `convert`는 오래 기다릴 수 있으므로 UI 스레드에서 호출할 수 없습니다.
 - 이미지는 파일 경로로 지정하며 상대 경로는 스크립트의 작업 디렉터리를 기준으로 해석됩니다. 출력은 기본적으로 원본 옆에 기록되며 (파일 이름에 `_converted` 또는 `_edited`가 붙음), `output` 옵션으로 위치를 지정할 수도 있습니다.
 - 이미지 선택에는 플러그인의 사진 접근 권한이 필요하며 선택 화면이 먼저 요청합니다. 선택, 보기, 편집은 플러그인 화면을 열므로 AutoJs6 화면이 보이는 상태에서 스크립트를 실행하는 것이 더 안정적입니다.
-- 실행 전에 `gallery.isAvailable()`로 플러그인을 사용할 수 있는지 확인할 수 있습니다. 전체 옵션과 오류 코드는 [AutoJs6 문서 > gallery](https://docs.autojs6.com/#/gallery)를 참고하세요.
+- 실행 전에 `gallery.isAvailable()`로 플러그인을 사용할 수 있는지 확인할 수 있습니다. 전체 옵션과 오류 코드는 [AutoJs6 문서 > gallery](https://supermonster003.github.io/AutoJs6-Documentation/#/gallery)를 참고하세요.
 
 ### 요구 사항
 

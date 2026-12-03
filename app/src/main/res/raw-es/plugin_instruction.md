@@ -29,7 +29,7 @@ if (images) {
 - Cada método tiene también una forma asíncrona que devuelve una Promise, por ejemplo `gallery.pickAsync`. Los métodos síncronos `pick`, `edit` y `convert` pueden esperar mucho tiempo y no deben llamarse en el hilo de la UI.
 - Las imágenes se indican por ruta de archivo, y las rutas relativas se resuelven respecto al directorio de trabajo del script. Por defecto, el resultado se escribe junto al original (el nombre de archivo recibe `_converted` o `_edited`), y la opción `output` indica otra ubicación.
 - Elegir imágenes requiere el acceso a fotos del plugin, que el selector solicita primero. Elegir, ver y editar abren las pantallas del plugin, por lo que los scripts son más fiables mientras la pantalla de AutoJs6 está visible.
-- Llame a `gallery.isAvailable()` antes de ejecutar para comprobar que el plugin está disponible. Todas las opciones y los códigos de error están en [Documentación de AutoJs6 > gallery](https://docs.autojs6.com/#/gallery).
+- Llame a `gallery.isAvailable()` antes de ejecutar para comprobar que el plugin está disponible. Todas las opciones y los códigos de error están en [Documentación de AutoJs6 > gallery](https://supermonster003.github.io/AutoJs6-Documentation/#/gallery).
 
 ### Requisitos
 

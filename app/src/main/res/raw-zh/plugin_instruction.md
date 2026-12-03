@@ -29,7 +29,7 @@ if (images) {
 - 每个方法都有返回 Promise 的异步形态, 例如 `gallery.pickAsync`. 同步的 `pick`, `edit` 与 `convert` 会等待较长时间, 不能在 UI 线程调用.
 - 图片用文件路径指定, 相对路径按脚本的工作目录解析. 输出默认写在原图旁 (文件名加 `_converted` 或 `_edited`), 也可以用 `output` 选项指定位置.
 - 选图需要插件的照片访问权限, 选图界面会先请求. 选图, 查看与编辑会打开插件界面, 在 AutoJs6 界面可见时运行脚本更可靠.
-- 运行前可以用 `gallery.isAvailable()` 确认插件可用. 完整的选项与错误代码见 [AutoJs6 文档 > gallery](https://docs.autojs6.com/#/gallery).
+- 运行前可以用 `gallery.isAvailable()` 确认插件可用. 完整的选项与错误代码见 [AutoJs6 文档 > gallery](https://supermonster003.github.io/AutoJs6-Documentation/#/gallery).
 
 ### 运行要求
 

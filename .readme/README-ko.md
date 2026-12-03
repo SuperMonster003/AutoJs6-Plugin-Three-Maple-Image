@@ -376,7 +376,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 문서: https://docs.autojs6.com
+- AutoJs6 문서: https://supermonster003.github.io/AutoJs6-Documentation
 - Android 안전한 파일 공유: https://developer.android.com/training/secure-file-sharing
 - Glide (이미지 로딩 및 렌더링 엔진): https://github.com/bumptech/glide
 

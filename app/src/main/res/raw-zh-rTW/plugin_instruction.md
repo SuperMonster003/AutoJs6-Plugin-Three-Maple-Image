@@ -29,7 +29,7 @@ if (images) {
 - 每個方法都有傳回 Promise 的非同步形式, 例如 `gallery.pickAsync`. 同步的 `pick`, `edit` 與 `convert` 會等待較長時間, 不能在 UI 執行緒呼叫.
 - 圖片以檔案路徑指定, 相對路徑依指令碼的工作目錄解析. 輸出預設寫在原圖旁 (檔案名稱加 `_converted` 或 `_edited`), 也可以用 `output` 選項指定位置.
 - 選圖需要外掛的相片存取權限, 選圖介面會先請求. 選圖, 檢視與編輯會開啟外掛介面, 在 AutoJs6 介面可見時執行指令碼更可靠.
-- 執行前可以用 `gallery.isAvailable()` 確認外掛可用. 完整的選項與錯誤代碼見 [AutoJs6 文件 > gallery](https://docs.autojs6.com/#/gallery).
+- 執行前可以用 `gallery.isAvailable()` 確認外掛可用. 完整的選項與錯誤代碼見 [AutoJs6 文件 > gallery](https://supermonster003.github.io/AutoJs6-Documentation/#/gallery).
 
 ### 執行需求
 
